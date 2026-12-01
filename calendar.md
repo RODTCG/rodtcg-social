@@ -139,3 +139,6 @@ New market draft for Dec 2 10:00: Delta Reign Mega Rayquaza ex SIR 138/103 (Metr
 
 ## Run Nov 30 (7:51 AM ET)
 Ready to approve: Nov 30 10:00 Dec 4 products (Metricool id 445418888) and Dec 2 10:00 Mega Rayquaza ex (446378829), both unchanged. Rechecked: Rare Candy, Bill's Archive and Bad Moon Rising still give Dec 4, no delay seen for these three (Bad Moon Rising, updated Nov 15, says the two tins were not yet confirmed on pokemon.com). Rayquaza: Double Holo $292.92 (Nov 28), TCGinvest $280.95 (Nov 24), consistent with caption. cards.json fetch blocked again (PROVENANCE_REQUIRED), so no listing drafts. Past-slot drafts to delete or reschedule: 399090658, 404100388, 443080388, 445418896. Next slot Dec 4 (not yet drafted).
+
+## Run Dec 1 (7:57 AM ET)
+Ready to approve: Dec 2 10:00 Mega Rayquaza ex (Metricool id 446378829, unchanged; DoubleHolo $292.92 Nov 28, TCGinvest $280.95 Nov 24) and new Dec 4 10:00 release-day post (id 449363977, uuid -7626357471342997546), image posts/2026-12/dec4_release_day.png (date and MSRP: Bill's Archive updated Nov 17, Rare Candy agrees on date). Nov 30 news draft (445418888) missed its slot and is replaced by the Dec 4 post: delete it. cards.json fetch blocked again (PROVENANCE_REQUIRED), so no listing drafts. Other past-slot drafts to delete: 399090658, 404100388, 443080388, 445418896. Next slot Dec 6.
