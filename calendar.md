@@ -142,3 +142,6 @@ Ready to approve: Nov 30 10:00 Dec 4 products (Metricool id 445418888) and Dec 2
 
 ## Run Dec 1 (7:57 AM ET)
 Ready to approve: Dec 2 10:00 Mega Rayquaza ex (Metricool id 446378829, unchanged; DoubleHolo $292.92 Nov 28, TCGinvest $280.95 Nov 24) and new Dec 4 10:00 release-day post (id 449363977, uuid -7626357471342997546), image posts/2026-12/dec4_release_day.png (date and MSRP: Bill's Archive updated Nov 17, Rare Candy agrees on date). Nov 30 news draft (445418888) missed its slot and is replaced by the Dec 4 post: delete it. cards.json fetch blocked again (PROVENANCE_REQUIRED), so no listing drafts. Other past-slot drafts to delete: 399090658, 404100388, 443080388, 445418896. Next slot Dec 6.
+
+## Run Dec 2 (7:52 AM ET)
+Ready to approve: Dec 2 10:00 Mega Rayquaza ex (Metricool id now 450939040, uuid -1657959217607258493), caption refreshed Dec 2: Cardrake $302.41 (Dec 1), Card Codex $301.50 (undated), PokeInvest ~$285-290 (Dec 2), so about $285-302; image unchanged (Nov 27 chart points). Dec 4 10:00 release-day post (id 449363977) unchanged: ICv2 and Rare Candy still give Dec 4 and MSRPs $21.99 / $31.99 (pages dated Aug 31 / Sep 2, no delay reported). Dec 6 not due yet. cards.json fetch not retried (blocked in all prior runs), so no listing drafts. Past-slot drafts to delete: 399090658, 404100388, 443080388, 445418896, 445418888. Next slot Dec 6.
