@@ -157,3 +157,6 @@ Metricool has only the Dec 4 release-day draft (id 449363977, past its slot: del
 
 ## Run Dec 6 (7:55 AM ET)
 Metricool has no posts or drafts for Dec 6-14 (the Dec 4 release-day draft 449363977 is no longer listed). Nothing drafted for Dec 6 or Dec 8. cards.json fetches fine via curl (updated Dec 6), but eBay is still blocked from the shell (403) and WebFetch (PROVENANCE_REQUIRED, permission unanswered), so no listing could be verified and no listing draft was made. Unverified candidates per cards.json: Maushold 146/128 $7.99 (qty 2), Zapdos 133/128 $6.49 (qty 2), Articuno 132/128 $5.99 (qty 3), Moltres 130/128 $4.49 (qty 4), Fuecoco ex 147/128 SIR $10.99, Meowth 144/128 $7.99, Sneasel 25/111 $6.99, Metagross 11/113 $6.99. No market refresh post made this run. Needs: allow WebFetch for ebay.com, or reply with the listings you want posted.
+
+## Run Dec 7
+Metricool has no posts or drafts for Dec 7-15 (nothing for Dec 8 or Dec 10). cards.json: the curl fetch worked, but eBay is still blocked from the shell (403) and WebFetch (PROVENANCE_REQUIRED, permission unanswered), so no listing could be verified and no listing draft was made. No market refresh post made this run. Needs: allow WebFetch for ebay.com, or reply with the listings you want posted.
