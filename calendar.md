@@ -160,3 +160,8 @@ Metricool has no posts or drafts for Dec 6-14 (the Dec 4 release-day draft 44936
 
 ## Run Dec 7
 Metricool has no posts or drafts for Dec 7-15 (nothing for Dec 8 or Dec 10). cards.json: the curl fetch worked, but eBay is still blocked from the shell (403) and WebFetch (PROVENANCE_REQUIRED, permission unanswered), so no listing could be verified and no listing draft was made. No market refresh post made this run. Needs: allow WebFetch for ebay.com, or reply with the listings you want posted.
+
+## Run Dec 8 (7:50 AM ET)
+Ready to approve: Dec 8 10:00 Mew ex FR 158/128 (Metricool id 459276492, uuid 65151627160012705), image posts/2026-12/dec8_mew_chart.png. Dec 10 10:00 Mega Rayquaza ex (id 459276508, uuid -1657959217607258493; the unapproved Dec 2 draft, moved and refreshed), image posts/2026-12/dec10_rayquaza_chart.png.
+Checked Dec 8, Mew: Pokemon Wizard $32.47, Mint $32.89 (dated Dec 8), PriceCharting $35.08, TCGIndex $35.08, TCGCharts $37.99. Rayquaza: Out of Games $276.59 (Dec 7), Double Holo $277.10, CardPrice $277.56 (Dec 8), PriceCharting $292.50 (undated).
+No listing drafts: eBay fetch still fails (PROVENANCE_REQUIRED, permission unanswered). Past-slot drafts with old numbers, do not approve, delete: 443080388, 445418888, 445418896, 449363977 (also 399090658, 404100388 if still present).
