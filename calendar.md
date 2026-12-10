@@ -168,3 +168,7 @@ No listing drafts: eBay fetch still fails (PROVENANCE_REQUIRED, permission unans
 
 ## Run Dec 9
 Metricool has one draft: Dec 10 10:00 Mega Rayquaza ex (id 459276508, uuid -1657959217607258493), numbers from Dec 8 ($277-293), unchanged; a Dec 9 tracker re-check found no usable price pages (search returned links only, fetch agent had no URLs). Dec 12 not drafted: eBay is still blocked (403 from shell, WebFetch unavailable), so no listing could be verified. Unverified cards.json candidates (updated Dec 9): Maushold 146/128 $7.99, Zapdos 133/128 $6.49, Articuno 132/128 $5.99, Moltres 130/128 $4.49, Meowth 144/128 $7.99, Fuecoco ex 147/128 SIR $10.99. Needs: allow ebay.com fetches, or reply with listings to post.
+
+## Run Dec 10 (7:57 AM ET)
+Ready to approve: Dec 10 10:00 Mega Rayquaza ex (Metricool id 462366828, uuid -1657959217607258493), refreshed to $275-282 (CardPrice $279.50 and Out of Games $275.31 Dec 10, DoubleHolo $282.32 Dec 9), image posts/2026-12/dec10_rayquaza_chart_v2.png. Dec 12 10:00 Classic Collection Charizard ~$129 / Lugia ~$135 (id 462366844, uuid 8581488467559793725), Out of Games Dec 10 with 7/30-day changes (DoubleHolo and Chase Season agree on price), image posts/2026-12/dec12_classic_chart.png.
+No listing drafts: cards.json fetch refused (PROVENANCE_REQUIRED, permission unanswered), so eBay listings were not checked. Past-slot drafts, do not approve, delete: 449363977 (Dec 4), 459276492 (Dec 8), plus any older ones still listed.
