@@ -9,12 +9,12 @@ W,H=1080,1350
 BG=(27,15,58);PINK=(255,79,154);CY=(34,211,238);CR=(255,246,229);LAV=(217,208,242)
 im=Image.new("RGB",(W,H),BG);d=ImageDraw.Draw(im)
 d.text((70,80),"MEW EX  FUTURISTIC RARE",font=f("Inter-Bold.otf",40),fill=CY)
-d.text((70,150),"~$32",font=f("Inter-ExtraBold.otf",190),fill=PINK)
-d.text((70,420),"tracker price, Dec 14-15*",font=f("Inter-Regular.otf",42),fill=CR)
+d.text((70,150),"~$30",font=f("Inter-ExtraBold.otf",190),fill=PINK)
+d.text((70,420),"tracker price, Dec 16-17*",font=f("Inter-Regular.otf",42),fill=CR)
 d.text((70,480),"Down from about $35 on Dec 8",font=f("Inter-Regular.otf",34),fill=LAV)
 x0,x1,y0,y1=110,970,740,1140
-# x = days since Sep 25; 77 days to Dec 15
-pts=[(0,119,"$119","Sep 25"),(22/77,55,"~$55","Oct 17"),(28/77,46,"~$46","Oct 23"),(62/77,31,"~$31","Nov 26"),(70/77,35,"~$35","Dec 8"),(1,32,"~$32","Dec 15")]
+# x = days since Sep 25; 83 days to Dec 17
+pts=[(0,119,"$119","Sep 25"),(22/83,55,"~$55","Oct 17"),(28/83,46,"~$46","Oct 23"),(62/83,31,"~$31","Nov 26"),(74/83,35,"~$35","Dec 8"),(1,30,"~$30","Dec 17")]
 def P(x,v): return (x0+x*(x1-x0), y1-(v/130)*(y1-y0))
 for g in (0,.5,1): d.line([(x0,y1-g*(y1-y0)),(x1,y1-g*(y1-y0))],fill=(58,42,107),width=2)
 xy=[P(p[0],p[1]) for p in pts]
@@ -33,6 +33,6 @@ im.paste(canvas,(640,40),canvas)
 d=ImageDraw.Draw(im)
 lf2=f("Inter-Bold.otf",30);t="Mew ex FR 158/128"
 d.text((640+60+150-d.textlength(t,font=lf2)/2,590),t,font=lf2,fill=CR)
-d.text((70,1220),"*Trackers ~$30-34 on Dec 14-15; earlier points approximate.",font=sf,fill=LAV)
+d.text((70,1220),"*Trackers ~$29-32 on Dec 16-17; earlier points approximate.",font=sf,fill=LAV)
 d.text((70,1265),"ROD TCG",font=f("Inter-ExtraBold.otf",44),fill=PINK)
-im.save("posts/2026-12/dec18_mew_chart.png")
+im.save("posts/2026-12/dec18_mew_chart_v2.png")
